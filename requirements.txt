@@ -8,5 +8,8 @@ langchain-huggingface
 langsmith
 faiss-cpu
 sentence-transformers
+transformers
+torch
+torchvision
 huggingface-hub
 pypdf
