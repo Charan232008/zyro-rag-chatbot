@@ -16,6 +16,13 @@ embeddings = HuggingFaceEmbeddings(
 )
 
 # Load FAISS vector store
+import os
+from vector_store import build_vector_store
+
+if not os.path.exists("faiss_index"):
+    print("Building FAISS index...")
+    build_vector_store()
+
 vector_store = FAISS.load_local(
     "faiss_index",
     embeddings,
